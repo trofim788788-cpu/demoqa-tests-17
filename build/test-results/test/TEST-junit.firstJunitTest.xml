@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="junit.firstJunitTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-05T17:00:29" hostname="DESKTOP-LLA5F8G" time="0.008">
+  <properties/>
+  <testcase name="firstTest()" classname="junit.firstJunitTest" time="0.008"/>
+  <system-out><![CDATA[ Это метод @BeforeAll Это метод @BeforeEachэто тест
+ Это метод @AfterEach Это метод @AfterAll]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
